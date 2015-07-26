@@ -1,6 +1,6 @@
 Welcome to the BasicRallyGrid wiki!
 
-'''
+'''javascript
    Ext.define('CustomApp', {
     extend: 'Rally.app.App',
     componentCls: 'app',
