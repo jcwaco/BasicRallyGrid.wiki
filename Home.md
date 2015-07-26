@@ -1,6 +1,6 @@
 Welcome to the BasicRallyGrid wiki!
 
-'''javascript
+```javascript
    Ext.define('CustomApp', {
     extend: 'Rally.app.App',
     componentCls: 'app',
@@ -27,4 +27,4 @@ Welcome to the BasicRallyGrid wiki!
             fetch: ['FormattedID', 'Name', 'ScheduleState']
         });
     },
-'''
+```
